@@ -1,7 +1,16 @@
 [
   {
-    "id": "markotab",
+    "id": "open-tuner",
     "order": 1,
+    "title": "Open Tuner",
+    "description": "An open-source guitar tuner with standard, Drop D, and Temple Baulín tunings. Features automatic string detection, left-handed mode, multiple themes, and a clean, distraction-free interface.",
+    "image": "../images/project-tuner.png",
+    "href": "https://tuner.dantecalderon.com/#/tuner",
+    "hrefText": "tuner.dantecalderon.com"
+  },
+  {
+    "id": "markotab",
+    "order": 2,
     "title": "MarkoTab",
     "description": "MarkoTab is a beautiful browser extension that replaces your new tab page with a clean, customizable dashboard. Keep your bookmarks front and center, organize your favorite sites, and access everything you need with ease.",
     "image": "../images/project-markotab.jpg",
@@ -10,7 +19,7 @@
   },
   {
     "id": "dolarsol-pe",
-    "order": 2,
+    "order": 3,
     "title": "dolarsol.pe",
     "description": "Compare USD/PEN exchange rates from multiple exchange houses in Peru. Instantly find the best rate and maximize your savings.",
     "image": "../images/project-dolarsol-pe.png",
@@ -19,7 +28,7 @@
   },
   {
     "id": "guitar-chords",
-    "order": 3,
+    "order": 4,
     "title": "Guitar Chords",
     "description": "An interactive guitar chord library featuring searchable diagrams, audio playback, and everything you need to learn and practice chords.",
     "image": "../images/project-guitar-chords.png",
@@ -28,7 +37,7 @@
   },
   {
     "id": "substackmd",
-    "order": 4,
+    "order": 5,
     "title": "SubstackMD",
     "description": "A browser extension that allows you to export your Substack posts to clean Markdown or publish to a Github repository in one click.",
     "image": "../images/project-substackmd.jpg",
@@ -37,7 +46,7 @@
   },
   {
     "id": "one-thing",
-    "order": 5,
+    "order": 6,
     "title": "One Thing",
     "description": "A GNOME Shell extension that keeps a single task or goal visible in your top bar, helping you stay focused throughout the day.",
     "image": "../images/project-one-thing.png",
@@ -46,7 +55,7 @@
   },
   {
     "id": "voice-recorder",
-    "order": 6,
+    "order": 7,
     "title": "Voice Recorder",
     "description": "An open source voice recorder that allows you to record and play back your voice for free.",
     "image": "../images/project-voice-recorder.gif",
@@ -55,7 +64,7 @@
   },
   {
     "id": "musicami",
-    "order": 7,
+    "order": 8,
     "title": "Musicami",
     "description": "An open-source music streaming player with playlists, collections, search, and seamless audio playback. Built around a third-party streaming API, it showcases full-stack development and a polished user experience.",
     "image": "../images/project_musicami.png",
@@ -64,7 +73,7 @@
   },
   {
     "id": "audio-tag-editor",
-    "order": 8,
+    "order": 9,
     "title": "Audio Tag Editor",
     "description": "A simple but useful app that allows you to edit the metadata of your MP3 and other audio files with ease. Update song titles, artists, albums, cover art, and more through a simple, intuitive interface designed for quick edits.",
     "image": "../images/audio_tag_editor02.png",
