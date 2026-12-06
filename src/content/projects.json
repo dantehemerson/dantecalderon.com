@@ -32,8 +32,8 @@
     "title": "Guitar Chords",
     "description": "An interactive guitar chord library featuring searchable diagrams, audio playback, and everything you need to learn and practice chords.",
     "image": "../images/project-guitar-chords.png",
-    "href": "https://guitar-chords-steel.vercel.app",
-    "hrefText": "guitar-chords.app"
+    "href": "https://chords.dantecalderon.com",
+    "hrefText": "chords.dantecalderon.com"
   },
   {
     "id": "substackmd",
